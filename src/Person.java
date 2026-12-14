@@ -27,7 +27,7 @@ public class Person{
     public char getGender(){
         return this.gender;
     }
-    public void setGender(Char gen){
+    public void setGender(char gen){
         this.gender = gen;
     }
 }

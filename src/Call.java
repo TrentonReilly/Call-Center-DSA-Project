@@ -9,4 +9,7 @@ public class Call{
     public Caller getCaller(){
         return null;
     }
+    public int issueDifficulty(){
+        return -1;
+    }
 }

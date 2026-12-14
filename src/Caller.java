@@ -1,27 +1,37 @@
 public class Caller extends Person implements Contactable{
-    public String getName(){
-        return null;
-    }
-    public void setName(String newName){}
 
-    public int getAge(){
-        return -1;
-    }
-    public void setAge(int newAge);
+    private String phoneNumber;
+    private String homeAddress;
 
-    public char getGender(){
-        return ‘x’;
-    }
-    public char setGender(Char gen){}
 
-    public int issueDifficulty(){
-        return -1;
+    public Caller(String name, int age, char gender, String homeAddress, String phoneNumber){
+        super (name, age, gender);
+        this.homeAddress = homeAddress;
+        this.phoneNumber = phoneNumber;
+
     }
-    public String getPhoneNumber(){return null;}
-    public void setPhoneNumber(String newNumber);
-    public String getHomeAddress(){return null;}
-    public void setHomeAddress(String newAddress);
-    public void makeCall(Contactable receiver){}
-    public void receiveCall(Contactable caller){}
+
+    public String getPhoneNumber(){
+        return phoneNumber;
+    }
+
+    public void setPhoneNumber(String newNumber) {
+        this.phoneNumber = newNumber;
+    }
+
+    public String getHomeAddress(){
+        return homeAddress;
+    }
+    public void setHomeAddress(String newAddress){
+        this.homeAddress = newAddress;
+    }
+
+    public void makeCall(Contactable receiver, String issue){
+
+    }
+
+    public void receiveCall(Call call){
+
+    }
 
 }

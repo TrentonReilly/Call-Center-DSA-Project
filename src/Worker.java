@@ -5,7 +5,7 @@ public class Worker extends Person{
         super(name, age, gender);
         this.workExperience = workExperience;
     }
-    public int get workExperience(){
+    public int getWorkExperience(){
         return workExperience;
     }
     public void setWorkExperience(int newExperience){

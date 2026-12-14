@@ -3,6 +3,6 @@ public interface Contactable {
     public void setPhoneNumber(String newNumber);
     public String getHomeAddress();
     public void setHomeAddress(String newAddress);
-    public void makeCall(Contactable receiver);
-    public void receiveCall(Contactable caller);
+    public void makeCall(Contactable receiver, String issue);
+    public void receiveCall(Call call);
 }
