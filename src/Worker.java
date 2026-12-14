@@ -8,7 +8,7 @@ public class Worker extends Person{
     public int get workExperience(){
         return workExperience;
     }
-    public void setWorkExperience(int newExp){
-        workExperience = newExp;
+    public void setWorkExperience(int newExperience){
+        workExperience = newExperience;
     }
 }
