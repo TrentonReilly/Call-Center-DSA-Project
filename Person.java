@@ -1,10 +1,33 @@
 public class Person{
-    public String getName();
-    public void setName(String newName);
+    private String name;
+    private int age;
+    private char gender;
+    private int workExperience;
 
-    public int getAge();
-    public void setAge(int newAge);
+    public Person(String name, int age, char gender){
+        this.name = name;
+        this.age = age;
+        this.gender = gender;
+    }
 
-    public char getGender();
-    public char setGender(Char gen);
+    public String getName(){
+        return name;
+    }
+    public void setName(String newName){
+        this.name = newName;
+    }
+
+    public int getAge(){
+        return age;
+    }
+    public void setAge(int newAge){
+        this.age = newAge;
+    }
+
+    public char getGender(){
+        return this.gender;
+    }
+    public void setGender(Char gen){
+        this.gender = gen;
+    }
 }

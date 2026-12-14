@@ -1,18 +1,14 @@
 public class Worker extends Person{
-    public String getName();
-    public void setName(String newName){}
+    private int workExperience;
 
-    public int getAge(){
-        return -1;
+    public Worker(String name, int age, char gender, int workExperience){
+        super(name, age, gender);
+        this.workExperience = workExperience;
     }
-    public void setAge(int newAge){}
-
-    public char getGender(){
-        return ‘x’;
-    }
-    public void setGender(Char gen){}
     public int get workExperience(){
-        return -1;
+        return workExperience;
     }
-    public void setWorkExperience{}
+    public void setWorkExperience(int newExp){
+        workExperience = newExp;
+    }
 }
