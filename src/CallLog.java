@@ -8,11 +8,6 @@ public class CallLog{
         log = new LinkedList<>();
     }
 
-    import java.util.LinkedList;
-import java.util.Scanner;
-
-public class CallLog{
-
     public static void main(String[] args){
 
     }
