@@ -9,7 +9,7 @@ public class CallCenter implements Contactable{
 
     public void addWorker(Worker worker){}
     public void removeworker(Worker worker){}
-    public void makeCall(Contactable receiver, String issue, int issueDiffuculty){
+    public void makeCall(Contactable receiver, int issueDiffuculty){
         receiver.receiveCall(new Call(receiver, this, issueDiffuculty));
     }
 
@@ -30,5 +30,10 @@ public class CallCenter implements Contactable{
 
     public void setHomeAddress(String newAddress) {
 
+    }
+    public void displayFace(){
+        System.out.println("---------------");
+        System.out.println("| Call Center |");
+        System.out.println("---------------");
     }
 }
