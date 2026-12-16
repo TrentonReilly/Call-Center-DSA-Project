@@ -131,4 +131,10 @@ public class CallCenter implements Contactable{
     public CallLog getCallLog(){
         return callLog;
     }
+    public Queue<Worker> getWorkerReadyList(){
+        return workerReadyList;
+    }
+    public Queue<Worker> getWorkerOnBreakList(){
+        return workerOnBreakList;
+    }
 }
