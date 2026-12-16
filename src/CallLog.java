@@ -12,13 +12,6 @@ public class CallLog{
 
     }
 
-
-    //doubly linked list
-    private LinkedList<Call> log;
-    public CallLog(){
-        log = new LinkedList<>();
-    }
-
     //naveed ngo 15 dec 2025 at 18:12 PST
     public void viewCallLog(){
         Scanner input = new Scanner(System.in);
