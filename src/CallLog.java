@@ -8,10 +8,6 @@ public class CallLog{
         log = new LinkedList<>();
     }
 
-    public static void main(String[] args){
-
-    }
-
     //naveed ngo 15 dec 2026 at 18:12 PST
     public void viewCallLog(){
 
