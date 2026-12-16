@@ -60,4 +60,12 @@ public class CallLog{
     public void wipeLog(){
         log.clear();
     }
+
+    public int size(){
+        return log.size();
+    }
+
+    public Call getCall(int index){
+        return log.get(index);
+    }
 }

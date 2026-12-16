@@ -127,4 +127,8 @@ public class CallCenter implements Contactable{
     public String toString(){
         return "Call Center info: Phone: " + phoneNumber + ", Address: " + address;
     }
+
+    public CallLog getCallLog(){
+        return callLog;
+    }
 }

@@ -49,4 +49,7 @@ public class Call{
     public void setWorker(Worker worker){
         this.worker = worker;
     }
+    public boolean isResolved(){
+        return issueStatus;
+    }
 }

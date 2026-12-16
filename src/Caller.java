@@ -9,7 +9,7 @@ public class Caller extends Person implements Contactable{
     private Queue<Call> callList;
 
 
-    public Caller(String name, int age, char gender, String homeAddress, String phoneNumber, String issue;){
+    public Caller(String name, int age, char gender, String homeAddress, String phoneNumber, String issue){
         super (name, age, gender);
         this.homeAddress = homeAddress;
         this.phoneNumber = phoneNumber;
@@ -40,7 +40,7 @@ public class Caller extends Person implements Contactable{
         this.issue = newIssue;
     }
 
-    public void makeCall(Contactable receiver, String issue, int issueDiffuculty){
+    public void makeCall(Contactable receiver, int issueDiffuculty){
         receiver.receiveCall(new Call(receiver, this, issueDiffuculty));
     }
 
@@ -49,7 +49,7 @@ public class Caller extends Person implements Contactable{
     }
 
     public String toString(){
-        return("Name: " + super.getName() + ", Age: " + super.getAge() + ", Gender: " + super.getGender() + ", Address: " + homeAddress + ", Phone: " + phoneNumber);
+        return("Name: " + super.getName() + ", Age: " + super.getAge() + ", Gender: " + super.getGender() + ", Address: " + homeAddress + ", Phone: " + phoneNumber + ", Issue: " + issue);
     }
 
     public Queue<Call> getCallList(){return null;}
