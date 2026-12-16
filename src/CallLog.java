@@ -1,5 +1,5 @@
-import java.util.LinkedList
-import java.util.Scanner;<E>;
+import java.util.LinkedList;
+import java.util.Scanner;
 
 public class CallLog{
     //doubly linked list
@@ -12,30 +12,41 @@ public class CallLog{
 
     }
 
-    //naveed ngo 15 dec 2025 at 18:12 PST
+    //naveed ngo 15 dec 2026 at 18:12 PST
     public void viewCallLog(){
+
+
+        if (log.isEmpty()){
+            System.out.println("No calls in the log.");
+            return;
+        }
         Scanner input = new Scanner(System.in);
+        int index = 0;
         while(true){
-            int index = 0;
-            System.out.println("Call Log: (x to move forward and y to go back)");
-            if (log.size() == 0){
-                System.out.println("No calls in the log.");
+            System.out.println("Log item #" + (index + 1) + " of " + log.size());
+            log.get(index).displayCall();
+            System.out.println("Call Log: (x to move forward and y to go back e to exit)");
+            String choice = input.nextLine();
+            if (choice.equals("x")){
+                if (index < log.size() - 1){
+                    index++;
+                }
+                else{
+                    System.out.println("End of log.");
+                }
+            }
+            else if (choice.equals("y")){
+                if (index > 0) {
+                    index--;
+                }
+                else{
+                    System.out.println("Start of log.");
+                }
+            }
+            else if (choice.equals("e")){
                 break;
             }
-            System.out.println("Log item #" + index + ": " + log.get(index).toString());
-            if (input.nextLine().equals("x")){
-                index++;
-                if (index >= log.size()){
-                    System.out.println("End of log.");
-                    break;
-                }
-            } else if (input.nextLine().equals("y")){
-                index--;
-                if (index < 0){
-                    System.out.println("Start of log.");
-                    break;
-                }
-            } else {
+            else{
                 System.out.println("Invalid input.");
             }
         }
@@ -48,21 +59,6 @@ public class CallLog{
 
     public Call removeCall(Call call){
         return log.remove(call) ? call : null; //added ? call : null because vscode told me to do so 
-    }
-
-    public void wipeLog(){
-        log.clear();
-    }
-}
-
-
-
-    public void addCall(Call call){
-        log.add(call);
-    }
-
-    public Call removeCall(Call call){
-        return log.remove(call);
     }
 
     public void wipeLog(){
