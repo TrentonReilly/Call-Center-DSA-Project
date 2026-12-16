@@ -14,7 +14,7 @@ public class Call{
     private Worker worker;
 
     /**
-     * Constructor to set up the objects' initial state
+     * Constructs an unresolved call with these people and issue difficulty
      * @param receiver
      * @param caller
      * @param issueDiffuculty
@@ -54,7 +54,7 @@ public class Call{
 
     /**
      * returns the name of the receiver (string)
-     * @return
+     * @return the call receiver
      */
     public Contactable getReceiver(){
         return receiver;
@@ -62,7 +62,7 @@ public class Call{
 
     /**
      * does NOT return anything, but it sets the person receiving the call
-     * @param receiver
+     * @param receiver being the new call receiver
      */
     public void setReceiver(Contactable receiver){
         this.receiver = receiver;
@@ -70,7 +70,7 @@ public class Call{
 
     /**
      * returns the name of the caller
-     * @return
+     * @return the caller
      */
     public Contactable getCaller(){
         return caller;
@@ -78,8 +78,8 @@ public class Call{
 
     /**
      * returns an integer that determines the difficulty of the issue of the caller
-     * scale of 1 to 3
-     * @return
+     * measured by a scale of 1 to 3
+     * @return issue diffuclty with the scale above
      */
     public int issueDifficulty(){
         return issueDiffuculty;
@@ -94,7 +94,7 @@ public class Call{
 
     /**
      * returns the name of the worker who will help the caller
-     * @return
+     * @return the assigned worker or null if there is no worker assigned
      */
     public Worker getWorker(){
         return worker;
@@ -111,7 +111,7 @@ public class Call{
     /**
      *
      * boolean that declares a caller's issue as solved
-     * @return
+     * @return issue status
      */
     public boolean isResolved(){
         return issueStatus;
