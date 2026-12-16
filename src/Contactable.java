@@ -1,5 +1,10 @@
 import java.util.Queue;
 
+/**
+ * Here holds the methods that make up a contactable preson.
+ * These represent traits of people that can interact with calls.
+ */
+
 public interface Contactable {
     public String getPhoneNumber();
     public void setPhoneNumber(String newNumber);

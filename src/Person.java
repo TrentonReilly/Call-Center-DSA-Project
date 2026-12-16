@@ -72,6 +72,7 @@ public class Person{
 
     /**
      * This prints multiple lines of dashes and slashes that resemble the sillhouette of a person.
+     * If there is no person, "Photo not found." is printed.
      */
     public void displayFace(){
         if(gender == 'M'){
