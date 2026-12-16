@@ -1,34 +1,30 @@
+import java.util.LinkedList
+import java.util.Scanner;<E>;
+
 public class CallLog{
-
-    public CallLog(Caller caller, Worker worker){
-
-    }
-
-    public boolean getIssueStatus(){
-        return false;
+    //doubly linked list
+    private LinkedList<Call> log;
+    public CallLog(){
+        log = new LinkedList<>();
     }
 
     public void viewCallLog(){
-
+        Scanner input = new Scanner(System.in);
+        while(true){
+            //do this
+        }
     }
 
-    public void nextCall(){
 
+    public void addCall(Call call){
+        log.add(call);
     }
 
-    public void previousCall(){
-
-    }
-
-    public void addCall(){
-
-    }
-
-    public Call removeCall(){
-        return null;
+    public Call removeCall(Call call){
+        return log.remove(call);
     }
 
     public void wipeLog(){
-
+        log.clear();
     }
 }
