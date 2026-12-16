@@ -1,8 +1,12 @@
+import java.util.LinkedList;
+import java.util.Queue;
+
 public class Caller extends Person implements Contactable{
 
     private String phoneNumber;
     private String homeAddress;
     private String issue;
+    private Queue<Call> callList;
 
 
     public Caller(String name, int age, char gender, String homeAddress, String phoneNumber, String issue;){
@@ -10,6 +14,7 @@ public class Caller extends Person implements Contactable{
         this.homeAddress = homeAddress;
         this.phoneNumber = phoneNumber;
         this.issue = issue;
+        callList = new LinkedList<Call>();
 
     }
 
@@ -35,16 +40,20 @@ public class Caller extends Person implements Contactable{
         this.issue = newIssue;
     }
 
-    public void makeCall(Contactable receiver, String issue){
-
+    public void makeCall(Contactable receiver, String issue, int issueDiffuculty){
+        receiver.receiveCall(new Call(receiver, this, issueDiffuculty));
     }
 
     public void receiveCall(Call call){
-
+        callList.add(call);
     }
 
     public String toString(){
         return("Name: " + super.getName() + ", Age: " + super.getAge() + ", Gender: " + super.getGender() + ", Address: " + homeAddress + ", Phone: " + phoneNumber);
     }
+
+    public Queue<Call> getCallList(){return null;}
+    public void setCallList(Queue<Call> callList){}
+    public void denyCall(){}
 
 }

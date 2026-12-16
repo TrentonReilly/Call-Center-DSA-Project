@@ -1,10 +1,10 @@
 public class Call{
-    private Worker worker;
-    private Caller caller;
+    private Contactable receiver;
+    private Contactable caller;
     private int issueDiffuculty;
 
-    public Call(Worker worker, Caller caller, int issueDiffuculty){
-        this.worker = worker;
+    public Call(Contactable receiver, Contactable caller, int issueDiffuculty){
+        this.receiver = receiver;
         this.caller = caller;
         this.issueDiffuculty = issueDiffuculty;
     }
@@ -12,16 +12,15 @@ public class Call{
         System.out.println("Caller:");
         System.out.println(caller.toString());
         caller.displayFace();
-        System.out.println("Worker:");
-        System.out.println(worker.toString());
-        worker.displayFace();
-        System.out.println(caller.getIssue());
+        System.out.println("Receiver:");
+        System.out.println(receiver.toString());
+        receiver.displayFace();
         System.out.println("IssueDiffuculty:" + issueDiffuculty);
     }
-    public Worker getWorker(){
-        return worker;
+    public Contactable getReceiver(){
+        return receiver;
     }
-    public Caller getCaller(){
+    public Contactable getCaller(){
         return caller;
     }
     public int issueDifficulty(){
