@@ -2,7 +2,6 @@ public class Person{
     private String name;
     private int age;
     private char gender;
-    private int workExperience;
 
     public Person(String name, int age, char gender){
         this.name = name;
@@ -29,5 +28,44 @@ public class Person{
     }
     public void setGender(char gen){
         this.gender = gen;
+    }
+
+
+    public void displayFace(){
+        if(gender == 'M'){
+            System.out.println("+--------------------+");
+            System.out.println("|       ______       |");
+            System.out.println("|     .'//////'.     |");
+            System.out.println("|    /__________\\    |");
+            System.out.println("|    |  -    -  |    |");
+            System.out.println("|   (|  o    o  |)   |");
+            System.out.println("|    |     >    |    |");
+            System.out.println("|    |   \\__/   |    |");
+            System.out.println("|     \\        /     |");
+            System.out.println("|      '.____.'      |");
+            System.out.println("|    ___|    |___    |");
+            System.out.println("|   /   \\    /   \\   |");
+            System.out.println("|  /      \\/      \\  |");
+            System.out.println("+--------------------+");
+        }
+        else if(gender == 'F'){
+            System.out.println("+--------------------+");
+            System.out.println("|      .-\"\"\"\"-.      |");
+            System.out.println("|    .'  ____  '.    |");
+            System.out.println("|   /  .'    '.  \\   |");
+            System.out.println("|  |  /  -  -  \\  |  |");
+            System.out.println("|  |  |  o  o  |  |  |");
+            System.out.println("|  |  |   >    |  |  |");
+            System.out.println("|  |  |  \\__/  |  |  |");
+            System.out.println("|  |   \\      /   |  |");
+            System.out.println("|  |    '-..-'    |  |");
+            System.out.println("| /     _|  |_     \\ |");
+            System.out.println("|/   .-'      '-.   \\|");
+            System.out.println("|  /              \\  |");
+            System.out.println("+--------------------+");
+        }
+        else{
+            System.out.println("Photo not found.");
+        }
     }
 }

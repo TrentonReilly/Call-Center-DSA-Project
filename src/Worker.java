@@ -11,4 +11,8 @@ public class Worker extends Person{
     public void setWorkExperience(int newExperience){
         workExperience = newExperience;
     }
+
+    public String toString(){
+        return("Name: " + super.getName() + ", Age: " + super.getAge() + ", Gender: " + super.getGender() + ", Experience: " + workExperience);
+    }
 }
